@@ -51,7 +51,7 @@
 
 ### 🌿 春间残牒の丛雨
 
-<img src="preview/%E6%98%A5%E9%97%B4%E6%88%8B%E7%89%8C%E3%81%AE%E4%B8%9B%E9%9B%A8.jpg" width="180">
+<img src="preview/chunjian.jpg" width="180">
 
 [⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-chunjian-renderA.png)<br>
 [⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-chunjian-renderB.png)<br>
