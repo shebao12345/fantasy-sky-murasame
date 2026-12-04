@@ -2,23 +2,52 @@
 
 > 4K 高精度动态同人 · 2160×3840（9:16 竖屏）· 30fps
 
-## 🖼️ 幻想天空与丛雨
+<table>
+<tr>
+<td align="center" width="25%" valign="top">
 
-![幻想天空与丛雨](preview/cover.jpg)
+### 🖼️ 幻想天空与丛雨
 
-| 版本 | 下载 |
-|---|---|
-| 循环版（首尾无缝衔接，适合当动态壁纸） | [⬇ 丛雨循环.mp4](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E4%B8%9B%E9%9B%A8%E5%BE%AA%E7%8E%AF.mp4) |
-| 原视频（原始完整版本） | [⬇ 丛雨原视频.mp4](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E4%B8%9B%E9%9B%A8%E5%8E%9F%E8%A7%86%E9%A2%91.mp4) |
+<img src="preview/cover.jpg" width="180">
 
-## 🌸 樱花羽衣の丛雨
+[⬇ 循环版（适合当动态壁纸）](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E4%B8%9B%E9%9B%A8%E5%BE%AA%E7%8E%AF.mp4)<br>
+[⬇ 原视频（原始完整版本）](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E4%B8%9B%E9%9B%A8%E5%8E%9F%E8%A7%86%E9%A2%91.mp4)
 
-![樱花羽衣の丛雨](preview/%E6%A8%B1%E8%8A%B1%E7%BE%BD%E8%A1%A3%E3%81%AE%E4%B8%9B%E9%9B%A8.jpg)
+</td>
+<td align="center" width="25%" valign="top">
 
-| 版本 | 下载 |
-|---|---|
-| 循环版（首尾无缝衔接，适合当动态壁纸） | [⬇ 樱花羽衣の丛雨循环.mp4](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E6%A8%B1%E8%8A%B1%E7%BE%BD%E8%A1%A3%E3%81%AE%E4%B8%9B%E9%9B%A8%E5%BE%AA%E7%8E%AF.mp4) |
-| 2D 原图（2160×3840 PNG） | [⬇ 樱花羽衣の丛雨.png](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/main/images/%E6%A8%B1%E8%8A%B1%E7%BE%BD%E8%A1%A3%E3%81%AE%E4%B8%9B%E9%9B%A8.png) |
+### 🌸 樱花羽衣の丛雨
+
+<img src="preview/%E6%A8%B1%E8%8A%B1%E7%BE%BD%E8%A1%A3%E3%81%AE%E4%B8%9B%E9%9B%A8.jpg" width="180">
+
+[⬇ 循环版](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E6%A8%B1%E8%8A%B1%E7%BE%BD%E8%A1%A3%E3%81%AE%E4%B8%9B%E9%9B%A8%E5%BE%AA%E7%8E%AF.mp4)<br>
+[⬇ 2D 原图（2160×3840 PNG）](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/main/images/%E6%A8%B1%E8%8A%B1%E7%BE%BD%E8%A1%A3%E3%81%AE%E4%B8%9B%E9%9B%A8.png)
+
+</td>
+<td align="center" width="25%" valign="top">
+
+### ⛩️ 静守穗织の丛雨
+
+<img src="preview/%E9%9D%99%E5%AE%88%E7%A9%97%E7%BB%87%E3%81%AE%E4%B8%9B%E9%9B%A8.jpg" width="180">
+
+[⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-jingshou-renderA.png)<br>
+[⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-jingshou-renderB.png)<br>
+[⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-jingshou-2D-live.mp4)
+
+</td>
+<td align="center" width="25%" valign="top">
+
+### 💧 水色の丛雨丸
+
+<img src="preview/%E6%B0%B4%E8%89%B2%E3%81%AE%E4%B8%9B%E9%9B%A8%E4%B8%B8.jpg" width="180">
+
+[⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-mizuiro-renderA.png)<br>
+[⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-mizuiro-renderB.jpeg)<br>
+[⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-mizuiro-2D-live.mp4)
+
+</td>
+</tr>
+</table>
 
 ## ⬇️ 下载说明
 
