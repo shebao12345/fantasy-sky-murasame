@@ -9,7 +9,8 @@
 <img src="preview/cover.jpg" width="180">
 
 [⬇ 2D live](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E4%B8%9B%E9%9B%A8%E5%BE%AA%E7%8E%AF.mp4)<br>
-[⬇ 原视频（原始完整版本）](https://raw.githubusercontent.com/shebao12345/fantasy-sky-murasame/dist/videos/%E4%B8%9B%E9%9B%A8%E5%8E%9F%E8%A7%86%E9%A2%91.mp4)
+[⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-fantasy-renderA.png)<br>
+[⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-fantasy-renderB.png)
 
 </td>
 <td align="center" width="25%" valign="top">
