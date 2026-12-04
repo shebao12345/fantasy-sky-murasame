@@ -68,8 +68,6 @@
 [⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-yuexia-2D-live.mp4)
 
 </td>
-</tr>
-<tr>
 <td align="center" width="25%" valign="top">
 
 ### 🌼 风花浅夏の丛雨
@@ -90,6 +88,19 @@
 [⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-natsukaze-renderA.png)<br>
 [⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-natsukaze-renderB.jpeg)<br>
 [⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-natsukaze-2D-live.mp4)
+
+</td>
+</tr>
+<tr>
+<td align="center" width="25%" valign="top">
+
+### 🌼 风花浅夏の丛雨
+
+<img src="preview/qianxia2.jpg" width="180">
+
+[⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-qianxia2-renderA.png)<br>
+[⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-qianxia2-renderB.png)<br>
+[⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-qianxia2-2D-live.mp4)
 
 </td>
 </tr>
