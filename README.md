@@ -1,7 +1,5 @@
 # 丛雨2D live合集
 
-> 4K 高精度动态同人 · 2160×3840（9:16 竖屏）· 30fps
-
 <table>
 <tr>
 <td align="center" width="25%" valign="top">
@@ -45,6 +43,29 @@
 [⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-mizuiro-renderA.png)<br>
 [⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-mizuiro-renderB.jpeg)<br>
 [⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-mizuiro-2D-live.mp4)
+
+</td>
+</tr>
+<tr>
+<td align="center" width="25%" valign="top">
+
+### 🌿 春间残牒の丛雨
+
+<img src="preview/%E6%98%A5%E9%97%B4%E6%88%8B%E7%89%8C%E3%81%AE%E4%B8%9B%E9%9B%A8.jpg" width="180">
+
+[⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-chunjian-renderA.png)<br>
+[⬇ 渲染图B](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-chunjian-renderB.png)<br>
+[⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-chunjian-2D-live.mp4)
+
+</td>
+<td align="center" width="25%" valign="top">
+
+### 🌙 月下の丛雨
+
+<img src="preview/%E6%9C%88%E4%B8%8B%E3%81%AE%E4%B8%9B%E9%9B%A8.jpg" width="180">
+
+[⬇ 渲染图A](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-yuexia-renderA.png)<br>
+[⬇ 2D live](https://github.com/shebao12345/fantasy-sky-murasame/releases/download/v1.0/murasame-yuexia-2D-live.mp4)
 
 </td>
 </tr>
